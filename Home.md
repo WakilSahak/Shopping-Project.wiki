@@ -1,5 +1,5 @@
-### Welcome to the Shopping-Project wiki!
-You can check the other project related pages by using the right side sidebar!
+## Welcome to the Shopping-Project wiki!
+You can check the other project related pages by using the right side sidebar! \n
 If you want to see the project in details you can check this 3 minutes video I made & fully represented the project in:
 https://youtu.be/ivFU1yvEH5Y 
 
